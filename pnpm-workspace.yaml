@@ -19,7 +19,7 @@ catalog:
   "@trpc/server": 11.31.3
   "@tsconfig/node26": 26.0.2
   "@types/cors": 2.8.19
-  "@types/node": 26.6.10
+  "@types/node": 26.6.11
   "@xterm/addon-clipboard": 0.2.0
   "@xterm/addon-fit": 0.11.0
   "@xterm/addon-unicode11": 0.9.0
@@ -27,7 +27,7 @@ catalog:
   assert: 2.1.0
   concurrently: 10.0.7
   cors: 2.8.6
-  cypress: 16.3.0
+  cypress: 16.4.0
   dree: 5.1.5
   eslint-plugin-import-zod: 1.2.1
   eslint-plugin-no-only-tests: 3.4.0

@@ -10,13 +10,13 @@ catalog:
   "@arethetypeswrong/cli": 0.18.5
   "@catppuccin/palette": 1.8.0
   "@changesets/changelog-github": 2.0.0
-  "@changesets/cli": 3.0.3
+  "@changesets/cli": 3.1.0
   "@mikavilpas/knip-config": 1.0.1
   "@mikavilpas/oxfmt-config": 3.0.3
   "@mikavilpas/oxlint-config": 3.0.1
   "@mikavilpas/syncpack-config": 1.0.1
-  "@trpc/client": 11.31.3
-  "@trpc/server": 11.31.3
+  "@trpc/client": 11.35.2
+  "@trpc/server": 11.35.2
   "@tsconfig/node26": 26.0.2
   "@types/cors": 2.8.19
   "@types/node": 26.6.11
@@ -25,26 +25,26 @@ catalog:
   "@xterm/addon-unicode11": 0.9.0
   "@xterm/xterm": 6.0.0
   assert: 2.1.0
-  concurrently: 10.0.7
+  concurrently: 10.1.0
   cors: 2.8.6
-  cypress: 16.4.0
+  cypress: 16.5.0
   dree: 5.1.5
   eslint-plugin-import-zod: 1.2.1
   eslint-plugin-no-only-tests: 3.4.0
-  knip: 6.48.0
+  knip: 6.50.0
   neovim: 5.5.0
   nodemon: 3.1.14
-  oxfmt: 0.80.0
-  oxlint-tsgolint: 7.0.2008
-  oxlint: 1.95.0
+  oxfmt: 0.81.0
+  oxlint-tsgolint: 7.0.2009
+  oxlint: 1.96.0
   prettier: 3.10.1
   sirv: 3.0.2
   string-width: 9.0.0
-  syncpack: 15.3.4
+  syncpack: 15.3.5
   tsx: 4.23.15
   type-fest: 6.0.3
   typescript: 7.0.2
-  vite: 8.3.8
+  vite: 8.4.1
   vitest: 5.1.2
   wait-on: 9.5.1
   winston: 3.19.0

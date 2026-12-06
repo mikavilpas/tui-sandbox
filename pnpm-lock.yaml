@@ -190,8 +190,8 @@ catalogs:
       specifier: 1.8.0
       version: 1.8.0
     '@changesets/changelog-github':
-      specifier: 2.0.0
-      version: 2.0.0
+      specifier: 2.0.1
+      version: 2.0.1
     '@changesets/cli':
       specifier: 3.1.0
       version: 3.1.0
@@ -208,11 +208,11 @@ catalogs:
       specifier: 1.0.1
       version: 1.0.1
     '@trpc/client':
-      specifier: 11.36.0
-      version: 11.36.0
+      specifier: 11.36.1
+      version: 11.36.1
     '@trpc/server':
-      specifier: 11.36.0
-      version: 11.36.0
+      specifier: 11.36.1
+      version: 11.36.1
     '@tsconfig/node26':
       specifier: 26.0.2
       version: 26.0.2
@@ -274,8 +274,8 @@ catalogs:
       specifier: 7.0.2009
       version: 7.0.2009
     prettier:
-      specifier: 3.10.1
-      version: 3.10.1
+      specifier: 3.10.2
+      version: 3.10.2
     sirv:
       specifier: 3.0.2
       version: 3.0.2
@@ -319,7 +319,7 @@ importers:
     devDependencies:
       '@changesets/changelog-github':
         specifier: 'catalog:'
-        version: 2.0.0
+        version: 2.0.1
       '@changesets/cli':
         specifier: 'catalog:'
         version: 3.1.0
@@ -410,10 +410,10 @@ importers:
         version: 1.8.0
       '@trpc/client':
         specifier: 'catalog:'
-        version: 11.36.0(@trpc/server@11.36.0(typescript@7.0.2))(typescript@7.0.2)
+        version: 11.36.1(@trpc/server@11.36.1(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.36.0(typescript@7.0.2)
+        version: 11.36.1(typescript@7.0.2)
       '@xterm/addon-clipboard':
         specifier: 'catalog:'
         version: 0.2.0
@@ -483,7 +483,7 @@ importers:
         version: 0.81.0
       prettier:
         specifier: 'catalog:'
-        version: 3.10.1
+        version: 3.10.2
       type-fest:
         specifier: 'catalog:'
         version: 6.0.3
@@ -526,8 +526,8 @@ packages:
     resolution: {integrity: sha512-FdS99KzRb4fVUCeMcXcIyUCa6wkUHVyIqFEd1joVERZ+dOVHV77Aq4owRKnfb5LDJ1Ank1ZY+9b0qJG6jGHDIg==}
     engines: {node: ^22.11 || ^24 || >=26}
 
-  '@changesets/changelog-github@2.0.0':
-    resolution: {integrity: sha512-i2c9rub+cYmgzYZ+xc6cFP/mOXRkd0pgcINOdsjC2rVGBWw95Kds7Nfpl9PHIB7QSmTfQdvkThVaUeYsW9tI8w==}
+  '@changesets/changelog-github@2.0.1':
+    resolution: {integrity: sha512-mIHmO9iMRPcdORzrhY1ZwyQ+rPj6PxjzjjidyIhYEYepr4Sqy9cZiVpzPCd5YMywEa3XR2t7BJk5CHVmtCx/DQ==}
     engines: {node: ^22.11 || ^24 || >=26}
 
   '@changesets/cli@3.1.0':
@@ -1524,14 +1524,14 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@trpc/client@11.36.0':
-    resolution: {integrity: sha512-iWysOcX+idvLINRMl9R36iuHRbdcJyFDxpDfLJx42uR4XEfaFkRTAroh6NL/nc2EvfNx8hl/hiXmssu2QIQWgQ==}
+  '@trpc/client@11.36.1':
+    resolution: {integrity: sha512-eOgLul8B0qT9qTjNppoX1Zht2Gr0c+x1nFs3vVbKGeeT0VmyIwWTanSJ++W4BYbcMnJHpLPuUUo2LMx8oGeReQ==}
     peerDependencies:
-      '@trpc/server': 11.36.0
+      '@trpc/server': 11.36.1
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.0':
-    resolution: {integrity: sha512-6//CxfJ0/Gr2sFjgqI89LlXmwnp0L1hKhqelHWYNG9RLFEehsjFAgoL7z4limWH6MuxhXIL/XRbLeEKqYgQx8A==}
+  '@trpc/server@11.36.1':
+    resolution: {integrity: sha512-FAiUUI5CYXTrUiXU9WekjmFNh8Y2YkEBoAClJQDR899pK0Ev3s7vBH9kfkPwjM4hkn3yFrBEuzETogwmC54xMw==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -2931,8 +2931,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3598,7 +3598,7 @@ snapshots:
     dependencies:
       '@changesets/types': 7.1.0
 
-  '@changesets/changelog-github@2.0.0':
+  '@changesets/changelog-github@2.0.1':
     dependencies:
       '@changesets/get-github-info': 1.0.1
       '@changesets/types': 7.1.0
@@ -4267,12 +4267,12 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@trpc/client@11.36.0(@trpc/server@11.36.0(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.1(@trpc/server@11.36.1(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.0(typescript@7.0.2)
+      '@trpc/server': 11.36.1(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/server@11.36.0(typescript@7.0.2)':
+  '@trpc/server@11.36.1(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
 
@@ -5733,7 +5733,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-bytes@5.6.0: {}
 

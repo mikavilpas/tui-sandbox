@@ -9,14 +9,14 @@ saveExact: true
 catalog:
   "@arethetypeswrong/cli": 0.18.5
   "@catppuccin/palette": 1.8.0
-  "@changesets/changelog-github": 2.0.0
+  "@changesets/changelog-github": 2.0.1
   "@changesets/cli": 3.1.0
   "@mikavilpas/knip-config": 1.0.1
   "@mikavilpas/oxfmt-config": 3.0.3
   "@mikavilpas/oxlint-config": 3.0.1
   "@mikavilpas/syncpack-config": 1.0.1
-  "@trpc/client": 11.36.0
-  "@trpc/server": 11.36.0
+  "@trpc/client": 11.36.1
+  "@trpc/server": 11.36.1
   "@tsconfig/node26": 26.0.2
   "@types/cors": 2.8.19
   "@types/node": 26.6.11
@@ -37,7 +37,7 @@ catalog:
   oxfmt: 0.81.0
   oxlint-tsgolint: 7.0.2009
   oxlint: 1.96.0
-  prettier: 3.10.1
+  prettier: 3.10.2
   sirv: 3.0.2
   string-width: 9.0.0
   syncpack: 15.3.5

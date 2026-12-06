@@ -1,4 +1,4 @@
-import { createTRPCClient, httpBatchLink, httpSubscriptionLink, splitLink } from "@trpc/client"
+import { createTRPCClient, httpBatchLink, httpSubscriptionLink, routerType, splitLink } from "@trpc/client"
 import type { Terminal } from "@xterm/xterm"
 
 import type { StartTerminalBrowserArguments } from "../../browser/neovim-client.js"
@@ -13,31 +13,36 @@ import type { TuiTerminalApi } from "../startTerminal.js"
 import { getTabId, startTerminal } from "../startTerminal.js"
 import { supportDA1 } from "./terminal-config.js"
 
+const createModuleTrpcClient = () =>
+  createTRPCClient({
+    router: routerType<AppRouter>(),
+    links: [
+      splitLink({
+        condition: operation => operation.type === "subscription",
+        true: httpSubscriptionLink({
+          url: "/trpc",
+        }),
+        false: httpBatchLink({
+          url: "/trpc",
+        }),
+      }),
+    ],
+  })
+type TerminalTerminalClientTrpc = ReturnType<typeof createModuleTrpcClient>
+
 /** Manages the terminal state in the browser as well as the (browser's)
  * connection to the server side terminal application api. */
 export class TerminalTerminalClient {
   public constructor(
     private readonly tabId: TabId,
     private readonly terminal: Terminal,
-    private readonly trpc: ReturnType<typeof createTRPCClient<AppRouter>>,
+    private readonly trpc: TerminalTerminalClientTrpc,
     private readonly inputQueue: BatchedAsyncQueue<TerminalInputEvent>,
     public readonly terminalApi: TuiTerminalApi,
   ) {}
 
   static async create(app: HTMLElement): Promise<TerminalTerminalClient> {
-    const trpc = createTRPCClient<AppRouter>({
-      links: [
-        splitLink({
-          condition: operation => operation.type === "subscription",
-          true: httpSubscriptionLink({
-            url: "/trpc",
-          }),
-          false: httpBatchLink({
-            url: "/trpc",
-          }),
-        }),
-      ],
-    })
+    const trpc = createModuleTrpcClient()
 
     const tabId = getTabId()
 

@@ -11,7 +11,7 @@ permissions:
 
 env:
   # renovate: datasource=git-refs-master packageName=https://github.com/neovim/neovim
-  NEOVIM_NIGHTLY_COMMIT: b091c9b0a030d78ec58022491c78489826e2763d
+  NEOVIM_NIGHTLY_COMMIT: 3e038128f52470d3d20ec0528ba6888d6d02a7ab
 
 jobs:
   pnpm-tests:

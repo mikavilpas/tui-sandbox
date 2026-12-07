@@ -208,11 +208,11 @@ catalogs:
       specifier: 1.0.1
       version: 1.0.1
     '@trpc/client':
-      specifier: 11.36.2
-      version: 11.36.2
+      specifier: 11.36.3
+      version: 11.36.3
     '@trpc/server':
-      specifier: 11.36.2
-      version: 11.36.2
+      specifier: 11.36.3
+      version: 11.36.3
     '@tsconfig/node26':
       specifier: 26.0.2
       version: 26.0.2
@@ -256,8 +256,8 @@ catalogs:
       specifier: 3.4.0
       version: 3.4.0
     knip:
-      specifier: 6.51.0
-      version: 6.51.0
+      specifier: 6.51.1
+      version: 6.51.1
     neovim:
       specifier: 5.5.0
       version: 5.5.0
@@ -325,7 +325,7 @@ importers:
         version: 3.1.0
       '@mikavilpas/knip-config':
         specifier: 'catalog:'
-        version: 1.0.1(knip@6.51.0(@clack/prompts@1.9.0))
+        version: 1.0.1(knip@6.51.1(@clack/prompts@1.9.0))
       '@mikavilpas/oxfmt-config':
         specifier: 'catalog:'
         version: 3.0.3(oxfmt@0.81.0)
@@ -352,7 +352,7 @@ importers:
         version: 3.4.0
       knip:
         specifier: 'catalog:'
-        version: 6.51.0(@clack/prompts@1.9.0)
+        version: 6.51.1(@clack/prompts@1.9.0)
       oxfmt:
         specifier: 'catalog:'
         version: 0.81.0
@@ -410,10 +410,10 @@ importers:
         version: 1.8.0
       '@trpc/client':
         specifier: 'catalog:'
-        version: 11.36.2(@trpc/server@11.36.2(typescript@7.0.2))(typescript@7.0.2)
+        version: 11.36.3(@trpc/server@11.36.3(typescript@7.0.2))(typescript@7.0.2)
       '@trpc/server':
         specifier: 'catalog:'
-        version: 11.36.2(typescript@7.0.2)
+        version: 11.36.3(typescript@7.0.2)
       '@xterm/addon-clipboard':
         specifier: 'catalog:'
         version: 0.2.0
@@ -1527,14 +1527,14 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@trpc/client@11.36.2':
-    resolution: {integrity: sha512-/8GFx2nFNoCdVTuKRuFn7vahBlcxg8+zCQ7IcfzRywYt3wNo0Y+pWLSBaF6FaZN1VGCn8tmjFH/69jvbvuKQAw==}
+  '@trpc/client@11.36.3':
+    resolution: {integrity: sha512-kddSGp67goYu/4LYA2QK7a+laekX8t9a30OOoLyc17Ds9AOKvUt4+c86OvQ02JheSxSLmqv/YLXNM3V4LaBLtA==}
     peerDependencies:
-      '@trpc/server': 11.36.2
+      '@trpc/server': 11.36.3
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.36.2':
-    resolution: {integrity: sha512-yMBIZpgOqOQFFojAEvBhIrQqonmc56cQ+VCGVgDHu2iHiEnqu77Yv373KHJbQv/4F25RbECQSNKjRWpcZYC71g==}
+  '@trpc/server@11.36.3':
+    resolution: {integrity: sha512-o9BzA+SIImH1q8XGrRyqYBPq+LP46JChsEPqttx21v+fdFsCHhqZuEuQ/yf/GWG9GCCA88CY53ZUyQhVKcsQNQ==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -2376,8 +2376,8 @@ packages:
     resolution: {integrity: sha512-NBcGGFbBA9s1VzD41QXDG+3++t9Mn5t1FpLdhESY6oKY4gYTFpX4wO3sqGUa0Srjtbfj3szX0RnemmrVRUdULA==}
     engines: {node: '>=10'}
 
-  globster@1.0.0:
-    resolution: {integrity: sha512-APS1ERVB06jZGI7HCr323vfva/KBXaZSPruNagnawp6UnKyGR823oVCRDAwETTHd7EI73outBLz2WNfUdS15+Q==}
+  globster@1.0.1:
+    resolution: {integrity: sha512-vQKXkjX2W/gG5tm4ONpQTQe/7kDnij4Zb7M+QD7px80jVo9xZLwep2jz3UuYvY18WrsJkzKPGafp1nvwshe/0w==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   gopd@1.2.0:
@@ -2570,8 +2570,8 @@ packages:
   keyv@4.5.4:
     resolution: {integrity: sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw==}
 
-  knip@6.51.0:
-    resolution: {integrity: sha512-+19Qmu6w5V2WuTWONNQQ3viybzAQf1Tq/GwvQMCPDGfytNrd8UfNms8P1YpeynticVRp308dCyT3dQ+DpJTX3A==}
+  knip@6.51.1:
+    resolution: {integrity: sha512-708u8ARC50tYA/dwMrLFWwD7LeD/FQOX7uO8p2Ms9pY0xHSUtpinClv5laFTPj9dig1uHOrHKNAexOA6bADl0w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3927,9 +3927,9 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mikavilpas/knip-config@1.0.1(knip@6.51.0(@clack/prompts@1.9.0))':
+  '@mikavilpas/knip-config@1.0.1(knip@6.51.1(@clack/prompts@1.9.0))':
     dependencies:
-      knip: 6.51.0(@clack/prompts@1.9.0)
+      knip: 6.51.1(@clack/prompts@1.9.0)
 
   '@mikavilpas/oxfmt-config@3.0.3(oxfmt@0.81.0)':
     dependencies:
@@ -4272,12 +4272,12 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@trpc/client@11.36.2(@trpc/server@11.36.2(typescript@7.0.2))(typescript@7.0.2)':
+  '@trpc/client@11.36.3(@trpc/server@11.36.3(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@trpc/server': 11.36.2(typescript@7.0.2)
+      '@trpc/server': 11.36.3(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@trpc/server@11.36.2(typescript@7.0.2)':
+  '@trpc/server@11.36.3(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
 
@@ -5155,7 +5155,7 @@ snapshots:
     dependencies:
       ini: 2.0.0
 
-  globster@1.0.0:
+  globster@1.0.1:
     dependencies:
       picomatch: 4.0.7
 
@@ -5334,11 +5334,11 @@ snapshots:
     dependencies:
       json-buffer: 3.0.1
 
-  knip@6.51.0(@clack/prompts@1.9.0):
+  knip@6.51.1(@clack/prompts@1.9.0):
     dependencies:
       formatly: 0.12.3(@clack/prompts@1.9.0)
       get-tsconfig: 4.14.3
-      globster: 1.0.0
+      globster: 1.0.1
       jiti: 2.7.0
       oxc-parser: 0.161.0
       oxc-resolver: 11.24.2

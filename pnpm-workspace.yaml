@@ -15,8 +15,8 @@ catalog:
   "@mikavilpas/oxfmt-config": 3.0.3
   "@mikavilpas/oxlint-config": 3.0.1
   "@mikavilpas/syncpack-config": 1.0.1
-  "@trpc/client": 11.36.6
-  "@trpc/server": 11.36.6
+  "@trpc/client": 11.36.7
+  "@trpc/server": 11.36.7
   "@tsconfig/node26": 26.0.2
   "@types/cors": 2.8.19
   "@types/node": 26.6.11
@@ -34,9 +34,9 @@ catalog:
   knip: 6.53.0
   neovim: 5.5.0
   nodemon: 3.1.14
-  oxfmt: 0.81.0
+  oxfmt: 0.82.0
   oxlint-tsgolint: 7.0.2009
-  oxlint: 1.96.0
+  oxlint: 1.97.0
   prettier: 3.10.2
   sirv: 3.0.2
   string-width: 9.0.0

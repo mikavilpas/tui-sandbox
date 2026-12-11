@@ -15,8 +15,8 @@ catalog:
   "@mikavilpas/oxfmt-config": 3.0.3
   "@mikavilpas/oxlint-config": 3.0.1
   "@mikavilpas/syncpack-config": 1.0.1
-  "@trpc/client": 11.36.7
-  "@trpc/server": 11.36.7
+  "@trpc/client": 11.36.8
+  "@trpc/server": 11.36.8
   "@tsconfig/node26": 26.0.2
   "@types/cors": 2.8.19
   "@types/node": 26.6.11
@@ -27,7 +27,7 @@ catalog:
   assert: 2.1.0
   concurrently: 10.1.0
   cors: 2.8.6
-  cypress: 16.5.0
+  cypress: 16.5.1
   dree: 5.1.5
   eslint-plugin-import-zod: 1.2.1
   eslint-plugin-no-only-tests: 3.4.0
@@ -44,7 +44,7 @@ catalog:
   tsx: 4.23.15
   type-fest: 6.0.3
   typescript: 7.0.2
-  vite: 8.4.1
+  vite: 8.4.2
   vitest: 5.1.2
   wait-on: 9.5.1
   winston: 3.19.0

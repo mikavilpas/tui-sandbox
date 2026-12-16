@@ -41,7 +41,7 @@ catalog:
   sirv: 3.0.2
   string-width: 9.0.0
   syncpack: 15.5.0
-  tsx: 4.23.15
+  tsx: 4.23.16
   type-fest: 6.0.3
   typescript: 7.0.2
   vite: 8.4.2

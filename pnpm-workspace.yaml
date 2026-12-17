@@ -34,9 +34,9 @@ catalog:
   knip: 6.56.0
   neovim: 5.5.0
   nodemon: 3.1.14
-  oxfmt: 0.82.0
+  oxfmt: 0.83.0
   oxlint-tsgolint: 7.0.2009
-  oxlint: 1.97.0
+  oxlint: 1.98.0
   prettier: 3.10.3
   sirv: 3.0.2
   string-width: 9.0.0
@@ -44,7 +44,7 @@ catalog:
   tsx: 4.23.16
   type-fest: 6.0.3
   typescript: 7.0.2
-  vite: 8.4.2
+  vite: 8.4.3
   vitest: 5.1.2
   wait-on: 9.5.1
   winston: 3.19.0

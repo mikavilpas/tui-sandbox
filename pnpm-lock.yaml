@@ -256,8 +256,8 @@ catalogs:
       specifier: 3.4.0
       version: 3.4.0
     knip:
-      specifier: 6.56.0
-      version: 6.56.0
+      specifier: 6.56.2
+      version: 6.56.2
     neovim:
       specifier: 5.5.0
       version: 5.5.0
@@ -325,7 +325,7 @@ importers:
         version: 3.2.0
       '@mikavilpas/knip-config':
         specifier: 'catalog:'
-        version: 1.0.1(knip@6.56.0(@clack/prompts@1.9.0))
+        version: 1.0.1(knip@6.56.2(@clack/prompts@1.9.0))
       '@mikavilpas/oxfmt-config':
         specifier: 'catalog:'
         version: 3.0.3(oxfmt@0.83.0)
@@ -352,7 +352,7 @@ importers:
         version: 3.4.0
       knip:
         specifier: 'catalog:'
-        version: 6.56.0(@clack/prompts@1.9.0)
+        version: 6.56.2(@clack/prompts@1.9.0)
       oxfmt:
         specifier: 'catalog:'
         version: 0.83.0
@@ -2567,8 +2567,8 @@ packages:
   keyv@4.5.4:
     resolution: {integrity: sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw==}
 
-  knip@6.56.0:
-    resolution: {integrity: sha512-G4J4elDW07P/LHRQosNL2UZghTN+0sjYYaY0dg8e6+gbqhoddguY0oLv0gz4Eb3oUhX0cHTs2N51AInFqD0Ehg==}
+  knip@6.56.2:
+    resolution: {integrity: sha512-N20BDG8LLMj8x6KdNuEmzvXvYyJO/iEeCjNwcbt4SZ4Elx3ziWPrwqwtVpoXCssAi5sqdoM+8GD3FRZyPqLjJw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3131,9 +3131,9 @@ packages:
     resolution: {integrity: sha512-BrpvfNAE3dcvq7ll3xVumzjKjZQ5tI1sEUIKr3Uoks0XUl45St3FlatVqef9prk4jRDzhW6WZg+3bk93y6pLjA==}
     engines: {node: '>=6'}
 
-  strip-json-comments@5.1.0:
-    resolution: {integrity: sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ==}
-    engines: {node: '>=22'}
+  strip-json-comments@5.0.3:
+    resolution: {integrity: sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==}
+    engines: {node: '>=14.16'}
 
   supports-color@11.0.0:
     resolution: {integrity: sha512-/zyImLdxhdygBIaVX0xTlQhKaCDLCrm665aqHk8xqK/Pa6k61fL6gwQGQq1k31yNyz6x55PppQgF2DMyPQa5xw==}
@@ -3925,9 +3925,9 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mikavilpas/knip-config@1.0.1(knip@6.56.0(@clack/prompts@1.9.0))':
+  '@mikavilpas/knip-config@1.0.1(knip@6.56.2(@clack/prompts@1.9.0))':
     dependencies:
-      knip: 6.56.0(@clack/prompts@1.9.0)
+      knip: 6.56.2(@clack/prompts@1.9.0)
 
   '@mikavilpas/oxfmt-config@3.0.3(oxfmt@0.83.0)':
     dependencies:
@@ -5330,7 +5330,7 @@ snapshots:
     dependencies:
       json-buffer: 3.0.1
 
-  knip@6.56.0(@clack/prompts@1.9.0):
+  knip@6.56.2(@clack/prompts@1.9.0):
     dependencies:
       formatly: 0.12.3(@clack/prompts@1.9.0)
       get-tsconfig: 4.14.7
@@ -5340,7 +5340,7 @@ snapshots:
       oxc-resolver: 11.25.0
       picomatch: 4.0.7
       smol-toml: 1.9.1
-      strip-json-comments: 5.1.0
+      strip-json-comments: 5.0.3
       unbash: 6.0.6
       yaml: 2.9.1
     transitivePeerDependencies:
@@ -5954,7 +5954,7 @@ snapshots:
 
   strip-final-newline@2.0.0: {}
 
-  strip-json-comments@5.1.0: {}
+  strip-json-comments@5.0.3: {}
 
   supports-color@11.0.0: {}
 

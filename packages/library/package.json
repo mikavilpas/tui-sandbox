@@ -79,7 +79,7 @@
     "vitest": "catalog:"
   },
   "peerDependencies": {
-    "cypress": "^13 || ^14 || ^15",
+    "cypress": "^16",
     "oxfmt": ">=0.56.0",
     "prettier": ">=3.3.3",
     "type-fest": ">=4.27.0",

@@ -1,5 +1,14 @@
 # Changelog
 
+## 13.0.7
+
+### Patch Changes
+
+- [#1733](https://github.com/mikavilpas/tui-sandbox/pull/1733) [`1e32bfb`](https://github.com/mikavilpas/tui-sandbox/commit/1e32bfb055daffa698ca8c67e4bdcc64f86a1819) Thanks [@mikavilpas](https://github.com/mikavilpas)! - fix(neovim): neovim not starting when it's installed with bob
+  
+  The sandbox overrides `$HOME`, which bob's `nvim` proxy needs for finding the active Neovim version. The real Neovim
+  executable is now used instead.
+
 ## 13.0.6
 
 ### Patch Changes

@@ -28,6 +28,8 @@ config.workspaces = {
       // used by the mise integration. The consumer provides the binary, we
       // just support it.
       "mise",
+      // used for finding the real Neovim executable, if bob is installed
+      "bob",
     ],
   },
 }

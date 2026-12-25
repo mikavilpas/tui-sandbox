@@ -18,6 +18,7 @@ import type { TestServerConfig } from "../../updateTestdirectorySchemaFile.js"
 import { DisposableSingleApplication } from "../../utilities/DisposableSingleApplication.js"
 import type { Lazy } from "../../utilities/Lazy.js"
 import { TerminalApplication } from "../../utilities/TerminalApplication.js"
+import { prependBobNeovimToPath } from "./environment/prependBobNeovimToPath.js"
 import { prependMiseBinPathsToPath, resolveMiseBinPaths } from "./environment/resolveMiseBinPaths.js"
 import { resolveMiseStateDirectory } from "./environment/resolveMiseStateDirectory.js"
 import { XdgRuntimeDirectory } from "./environment/XdgRuntimeDirectory.js"
@@ -235,6 +236,8 @@ export class NeovimApplication implements AsyncDisposable {
       } satisfies TestEnvironmentCommonEnvironmentVariables),
       NVIM_APPNAME: NVIM_APPNAME ?? "nvim",
     }
+
+    env = prependBobNeovimToPath(env)
 
     if (config.integrations.mise) {
       const miseStateDirectory = resolveMiseStateDirectory()

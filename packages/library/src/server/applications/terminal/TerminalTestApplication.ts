@@ -12,6 +12,7 @@ import type {
 import type { TestServerConfig } from "../../updateTestdirectorySchemaFile.js"
 import { DisposableSingleApplication } from "../../utilities/DisposableSingleApplication.js"
 import { TerminalApplication } from "../../utilities/TerminalApplication.js"
+import { prependBobNeovimToPath } from "../neovim/environment/prependBobNeovimToPath.js"
 import { prependMiseBinPathsToPath, resolveMiseBinPaths } from "../neovim/environment/resolveMiseBinPaths.js"
 import { resolveMiseStateDirectory } from "../neovim/environment/resolveMiseStateDirectory.js"
 import { XdgRuntimeDirectory } from "../neovim/environment/XdgRuntimeDirectory.js"
@@ -111,6 +112,8 @@ export default class TerminalTestApplication implements AsyncDisposable {
       XDG_RUNTIME_DIR: xdgRuntimeDir,
       TUI_SANDBOX_TEST_ENVIRONMENT_PATH: testDirectory.testEnvironmentPath,
     } satisfies TestEnvironmentCommonEnvironmentVariables
+
+    env = prependBobNeovimToPath(env)
 
     if (config.integrations.mise) {
       Object.assign(env, {

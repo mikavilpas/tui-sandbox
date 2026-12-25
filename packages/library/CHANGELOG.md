@@ -1,5 +1,13 @@
 # Changelog
 
+## 14.0.0
+
+### Major Changes
+
+- [#1735](https://github.com/mikavilpas/tui-sandbox/pull/1735) [`d5f2bf6`](https://github.com/mikavilpas/tui-sandbox/commit/d5f2bf6c12d01dc3f2bbe4ccacecbe095980b01d) Thanks [@mikavilpas](https://github.com/mikavilpas)! - fix!: extend cypress support to ^16, only support that
+  
+  The others are not needed by any of my projects, so simplify.
+
 ## 13.0.7
 
 ### Patch Changes

@@ -1,8 +1,8 @@
 [tools]
 "github:EmmyLuaLs/emmylua-analyzer-rust" = { version = "0.25.1", matching = "emmylua_ls" }
-"github:rvben/rumdl" = "0.4.4"
+"github:rvben/rumdl" = "0.4.5"
 
 # small sample application that can be installed with mise and used in the test
 # environment
 cowsay = "latest"
-zizmor = "1.33.1"
+zizmor = "1.34.0"

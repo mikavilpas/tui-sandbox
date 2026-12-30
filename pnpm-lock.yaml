@@ -256,8 +256,8 @@ catalogs:
       specifier: 3.4.0
       version: 3.4.0
     knip:
-      specifier: 6.58.0
-      version: 6.58.0
+      specifier: 6.59.0
+      version: 6.59.0
     neovim:
       specifier: 5.5.0
       version: 5.5.0
@@ -325,7 +325,7 @@ importers:
         version: 3.2.0
       '@mikavilpas/knip-config':
         specifier: 'catalog:'
-        version: 1.0.1(knip@6.58.0)
+        version: 1.0.1(knip@6.59.0)
       '@mikavilpas/oxfmt-config':
         specifier: 'catalog:'
         version: 3.0.3(oxfmt@0.84.0)
@@ -352,7 +352,7 @@ importers:
         version: 3.4.0
       knip:
         specifier: 'catalog:'
-        version: 6.58.0
+        version: 6.59.0
       oxfmt:
         specifier: 'catalog:'
         version: 0.84.0
@@ -2576,8 +2576,8 @@ packages:
   keyv@4.5.4:
     resolution: {integrity: sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw==}
 
-  knip@6.58.0:
-    resolution: {integrity: sha512-8nsR2coSp3AS4uFclRFVX5DOAS3Fi9SFhPUj3ztW2M+xKzfVP7xXqx9drWlcOFj9hLACQt6rhVtmcjCiiGIHpg==}
+  knip@6.59.0:
+    resolution: {integrity: sha512-go++yOJs8hIFiCAz/XqazSyreUFOhv/daDOVhSqv6eL3P0ZI6iSHqRq7NneMVmuflP3HnZoOlCGoR++1ZzE9qw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3929,9 +3929,9 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mikavilpas/knip-config@1.0.1(knip@6.58.0)':
+  '@mikavilpas/knip-config@1.0.1(knip@6.59.0)':
     dependencies:
-      knip: 6.58.0
+      knip: 6.59.0
 
   '@mikavilpas/oxfmt-config@3.0.3(oxfmt@0.84.0)':
     dependencies:
@@ -5337,7 +5337,7 @@ snapshots:
     dependencies:
       json-buffer: 3.0.1
 
-  knip@6.58.0:
+  knip@6.59.0:
     dependencies:
       formatly: 0.14.0
       get-tsconfig: 4.14.8
